@@ -1,3 +1,5 @@
+![HackerRankGym banner](asserts/hackerrank-gym.png)
+
 # HackerRankGym
 
 A hands-on code repository for practicing [HackerRank](https://www.hackerrank.com/) challenges. Solutions are organized by challenge track and day, with one self-contained C++ source file per problem for local compilation and testing.
